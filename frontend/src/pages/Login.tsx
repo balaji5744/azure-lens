@@ -38,12 +38,12 @@ export default function Login() {
         <div className="text-center mb-10 fade-up">
           <div className="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-accent/10 border border-accent/20 mb-4 relative">
             <span className="font-display text-xl font-bold text-accent">
-              AI
+              AZ
             </span>
             <div className="absolute -top-1 -right-1 w-3 h-3 bg-accent rounded-full animate-pulse" />
           </div>
           <h1 className="font-display text-xl font-bold tracking-widest text-white">
-            COST<span className="text-accent">DETECTIVE</span>
+            AZURE<span className="text-accent">LENS</span>
           </h1>
           <p className="text-subtle text-sm mt-2">
             AI-powered Azure cost intelligence

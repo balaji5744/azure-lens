@@ -21,11 +21,11 @@ export default function Navbar() {
           <div className="relative w-8 h-8 flex items-center justify-center">
             <div className="absolute inset-0 rounded-lg bg-accent/10 border border-accent/20 group-hover:border-accent/40 transition-colors" />
             <span className="relative text-accent font-display text-xs font-bold">
-              AI
+              AZ
             </span>
           </div>
           <span className="font-display text-sm font-semibold tracking-widest text-white/90">
-            COST<span className="text-accent">DETECTIVE</span>
+            AZURE<span className="text-accent">LENS</span>
           </span>
         </Link>
 
